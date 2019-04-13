@@ -9,9 +9,10 @@ Testing is performed like this
 for example
 
 > `Athens` to `Greece` is like `Baghdad` to ?
-> the answer should be `Iraq`
 
-the relations are
+the answer should be `Iraq`
+
+relations are listed below
 
 ## Semantic relations:
 
