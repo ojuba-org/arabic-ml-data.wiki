@@ -12,7 +12,26 @@ for example
 
 the relations are
 
-- capital/country
-- country/currency
-- family members male/female
-- city/state (USA)
+## Semantic relations:
+
+- capital/country - like Amman/Jordan.
+- country/currency - like Jordan/Dinar.
+- family members male/female - like brother/sister.
+- city/state (USA) - like Houston/Texas.
+
+## Grammatical relations
+
+- adjective/adverb - like apparent/apparently.
+- opposite - like aware/unaware.
+- comparative - like bad/worse and big/bigger.
+- superlative - like bad/worst and big/biggest.
+- present-participle like code/coding
+- nationality/adjective like Albania/Albanian
+- past-tense like decreasing/decreased
+- plural like bird/birds
+- plural-verbs like eat/eats
+
+
+
+
+
