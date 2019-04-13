@@ -10,7 +10,13 @@ for example
 
 > `Athens` to `Greece` is like `Baghdad` to ?
 
-the answer should be `Iraq`
+the answer should be `Iraq`.
+
+In symbols it's written as
+
+```
+T4 = T3 + (T2-T1)
+```
 
 relations are listed below
 
@@ -35,3 +41,33 @@ relations are listed below
 - plural like bird/birds
 - plural-verbs like eat/eats
 
+## Format
+
+A simple `CSV` file would do the 
+
+```
+t1,t2,t3,t4
+```
+
+make sure to cycle the pivot `t1` and `t2`
+
+```
+# Amman as pivot
+Amman,Jordan,Baghdad,Iraq
+Amman,Jordan,Cairo,Egypt
+# Baghdad as pivot
+Baghdad,Iraq,Amman,Jordan
+Baghdad,Iraq,Cairo,Egypt
+# Cairo as pivot
+Cairo,Egypt,Amman,Jordan
+Cairo,Egypt,Baghdad,Iraq
+```
+
+## Relations and Corpus
+
+The evaluation should have terms from the corpus,
+for example if the corpus is Quran or Hadith or any traditional textbook we should not expect
+that to be hold any semantics of reflecting modern political geography like City/Country relations.
+
+
+ 
